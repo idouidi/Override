@@ -39,7 +39,6 @@ int main(void)
                 kill(pid, 9);
                 break;
             }
-            // sinon : retour en haut de la boucle -> wait()
         }
     }
     return 0;
